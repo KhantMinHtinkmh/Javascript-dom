@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            This is the practice for document object model
+        </title>
+    </head>
+    <body>
+        <h1>this is the practice page for dom</h1>
+        <ul>
+            <li>
+                <p class="text">this is the text 1</p>
+            </li>
+            <hr>
+            <li>
+                <p class="text">this is the text 2</p>
+            </li>
+            <hr>
+            <li>
+                <p class="text">this is the text 3</p>
+            </li>
+            <hr>
+            <li>
+                <p class="text">this is the text 4</p>
+            </li>
+            <hr>
+
+        </ul>
+    </body>
+    <script>
+        let itemCollection = document.getElementsByClassName("text");
+        console.log(itemCollection);
+       let =newCollection = Array.from(itemCollection)
+     
+        newCollection.forEach((item) => console.log(item));
+
+
+        for (let i = 0; i < itemCollection.length; i++){
+            console.log(itemCollection[i])
+        }
+     
+    </script>
+</html> 

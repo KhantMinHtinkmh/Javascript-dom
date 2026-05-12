@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+         <meta name="viewport" content="width-devices0width, initial-scale-=1.0">
+         <title>Event listner</title>
+    </head>
+    <body>
+        <div class="header">
+            <p>Hello</p>
+            <h1 id="heading">Welocome to my practice page</h1>
+            <p>Hello World</p>
+        </div>
+    </body>
+    <script>
+        let heading = document.getElementById("heading")
+        heading.addEventListener("click", function(event){
+            console.log(event)
+            heading.textContent = "this is the updated one"
+            heading.style.color = "red"
+        })
+    </script>
+</html>

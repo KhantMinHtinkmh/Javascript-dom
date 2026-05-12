@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, iiniital-scale=1.0"/>
+        <title>Inserting into document</title>
+    </head>
+    <body>
+        <div class="header">
+            <button id="button">Click</button>
+            <ul id="mylist">
+                <li>tea</li>
+                <li>coffee</li>
+            </ul>
+        </div>
+        <script>
+            const button = document.getElementById("button")
+            const mylist = document.getElementById('mylist')
+            button.addEventListener("click",function(){
+                let liElement = document.createElement("li")
+                liElement.innerText= "milk";
+                //mylist.insertBefore(liElement, null)
+                //mylist.appendChild(liElement)
+                mylist.insertAdjacentElement("beforebegin",liElement)
+            })
+        </script>
+    </body>
+</html>
